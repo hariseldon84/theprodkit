@@ -1,0 +1,4 @@
+{
+  "decisions": [{ "id": "D-001", "title": "Recipes stay on the household server", "status": "approved", "date": "2026-01-10" }],
+  "risks": [{ "id": "R-001", "title": "No backup yet", "severity": "high", "mitigation": "Weekly export", "owner": "Owner" }]
+}

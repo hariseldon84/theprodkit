@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Project dashboard</title>
+  <link rel="preload" href="./assets/fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css"><script src="./app.js" defer></script>
+</head>
+<body>
+<div class="studio-shell">
+  <aside class="rail" aria-label="Sections">
+    <a class="brand-mark" href="#overview" aria-label="Home" title="Home"><img src="./assets/icons/squares-four.svg" alt="" class="icon"></a>
+    <nav id="rail-nav" aria-label="All sections"></nav>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <label class="project-pick"><span>Project</span><select id="project" aria-label="Choose project"></select></label>
+      <nav class="topnav" id="topnav" aria-label="Main views"></nav>
+      <div class="topbar-actions">
+        <button id="open-search" class="search-trigger"><img src="./assets/icons/magnifying-glass.svg" alt="" class="icon"><span>Find a resource</span></button>
+        <button id="theme" class="icon-button" aria-label="Switch light or dark" title="Light / dark">◐</button>
+        <button id="toggle-focus" class="icon-button" aria-label="Show or hide project focus" aria-expanded="true" aria-controls="focus-panel" title="Project focus"><img src="./assets/icons/sidebar-simple.svg" alt="" class="icon"></button>
+      </div>
+    </header>
+    <div class="workspace-grid">
+      <main>
+        <div class="breadcrumb"><span id="crumb-project">Projects</span><img src="./assets/icons/arrow-right.svg" alt="" class="icon"><span id="crumb">Overview</span></div>
+        <div class="page-heading"><div class="title-group"><h1 id="title">Overview</h1><span class="live-badge"><span class="status-dot"></span>Live</span></div><div class="heading-actions"><button id="refresh" class="icon-button" aria-label="Refresh" title="Refresh"><img src="./assets/icons/arrows-clockwise.svg" alt="" class="icon"></button></div></div>
+        <div class="context-row" id="context"><span id="sync" role="status">Connecting…</span></div>
+        <div id="error" role="alert" hidden></div>
+        <div class="toolbar" id="toolbar"><label class="search"><img src="./assets/icons/magnifying-glass.svg" alt="" class="icon"><input id="search" type="search" placeholder="Search this view…" aria-label="Search this view"></label><select id="filter" aria-label="Filter"></select><span id="count"></span></div>
+        <section id="content" aria-live="polite"><div class="empty">Loading…</div></section>
+        <footer><span>theprodkit</span><span>Private, on this computer <span class="status-dot"></span></span></footer>
+      </main>
+      <aside id="focus-panel" class="focus-panel" aria-label="Project focus">
+        <div class="focus-header"><h2><img src="./assets/icons/squares-four.svg" alt="" class="icon">Project focus</h2><button id="close-focus" class="icon-button" aria-label="Close project focus"><img src="./assets/icons/x.svg" alt="" class="icon"></button></div>
+        <div id="focus-content"></div>
+      </aside>
+    </div>
+  </div>
+</div>
+<dialog id="reader"><div class="reader-head"><div><small>DOCUMENT</small><strong id="reader-title"></strong></div><button id="close-reader" class="icon-button" aria-label="Close document"><img src="./assets/icons/x.svg" alt="" class="icon"></button></div><div id="reader-body" class="doc"></div></dialog>
+<dialog id="design-reader" aria-labelledby="design-title"><div class="reader-head"><div><small>DESIGN REVIEW</small><strong id="design-title"></strong></div><button id="close-design" class="icon-button" aria-label="Close preview"><img src="./assets/icons/x.svg" alt="" class="icon"></button></div><div class="design-viewer-controls"><button id="design-previous">← Previous</button><span id="design-position" aria-live="polite"></span><button id="design-next">Next →</button><button id="design-zoom" aria-pressed="false">Actual size</button></div><div class="design-viewer"><img id="design-image" alt=""><iframe id="design-frame" title="Design preview" sandbox="allow-scripts" hidden></iframe></div><div class="design-viewer-foot"><span id="design-note"></span><a id="design-download" class="text-link" download>Download</a></div></dialog>
+</body>
+</html>

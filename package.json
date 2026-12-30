@@ -1,0 +1,31 @@
+{
+  "name": "theprodkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "theprodkitmethod: one private way of building products with coding agents, and one dashboard for all of them",
+  "bin": {
+    "theprodkit": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "dashboard/server.js",
+    "dashboard/public",
+    "skill",
+    "templates",
+    "examples",
+    "kit.js"
+  ],
+  "scripts": {
+    "start": "node bin/cli.js start",
+    "stop": "node bin/cli.js stop",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hariseldon84/theprodkit.git"
+  }
+}
